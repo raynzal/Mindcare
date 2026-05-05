@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>MindCare</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* KIRI */
+.left {
+    flex: 1;
+    position: relative;
+    padding: 60px;
+    color: white;
+    overflow: hidden;
+}
+
+.left::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url('bg.jpeg') center/cover no-repeat;
+    z-index: 1;
+}
+
+.left::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(30,60,114,0.35);
+    z-index: 2;
+}
+
+.left-content {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    z-index: 3;
+    max-width: 400px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.6);
+}
+
+.left h1 {
+    font-size: 80px;
+    margin: 0;
+    font-weight: 900;
+}
+
+.left p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* KANAN */
+.right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 500px;
+}
+
+label {
+    font-weight: 500;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.scale {
+    background: #eef3ff;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.result {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+.kategori-rendah { color: green; font-weight: bold; }
+.kategori-sedang { color: orange; font-weight: bold; }
+.kategori-tinggi { color: red; font-weight: bold; }
+
+</style>
+
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<!-- KIRI -->
+<div class="left">
+    <div class="left-content">
+        <h1>MindCare</h1>
+        <p><i>Kenali Diri, Jaga Kesehatan Mental Anda</i></p>
+    </div>
+</div>
+
+<!-- KANAN -->
+<div class="right">
+<div class="card">
+
+<div class="scale">
+<b>Skala Penilaian:</b><br>
+1 = Sangat Jarang | 
+2 = Jarang | 
+3 = Kadang-kadang | 
+4 = Cukup Sering | 
+5 = Sering | 
+6 = Sangat Sering
+</div>
+
+<form>
+
+<label>Sering merasa sedih berkepanjangan</label>
+<select id="g1">
+<option value="">Pilih</option>
+<option value="1">1 - Sangat Jarang</option>
+<option value="2">2 - Jarang</option>
+<option value="3">3 - Kadang-kadang</option>
+<option value="4">4 - Cukup Sering</option>
+<option value="5">5 - Sering</option>
+<option value="6">6 - Sangat Sering</option>
+</select>
+
+<label>Sering merasa cemas atau khawatir berlebihan</label>
+<select id="g2">
+<option value="">Pilih</option>
+<option value="1">1 - Sangat Jarang</option>
+<option value="2">2 - Jarang</option>
+<option value="3">3 - Kadang-kadang</option>
+<option value="4">4 - Cukup Sering</option>
+<option value="5">5 - Sering</option>
+<option value="6">6 - Sangat Sering</option>
+</select>
+
+<label>Mengalami perubahan suasana hati ekstrem</label>
+<select id="g3">
+<option value="">Pilih</option>
+<option value="1">1 - Sangat Jarang</option>
+<option value="2">2 - Jarang</option>
+<option value="3">3 - Kadang-kadang</option>
+<option value="4">4 - Cukup Sering</option>
+<option value="5">5 - Sering</option>
+<option value="6">6 - Sangat Sering</option>
+</select>
+
+<label>Sering mendengar atau melihat sesuatu yang tidak nyata</label>
+<select id="g4">
+<option value="">Pilih</option>
+<option value="1">1 - Sangat Jarang</option>
+<option value="2">2 - Jarang</option>
+<option value="3">3 - Kadang-kadang</option>
+<option value="4">4 - Cukup Sering</option>
+<option value="5">5 - Sering</option>
+<option value="6">6 - Sangat Sering</option>
+</select>
+
+<label>Melakukan tindakan berulang tanpa kontrol</label>
+<select id="g5">
+<option value="">Pilih</option>
+<option value="1">1 - Sangat Jarang</option>
+<option value="2">2 - Jarang</option>
+<option value="3">3 - Kadang-kadang</option>
+<option value="4">4 - Cukup Sering</option>
+<option value="5">5 - Sering</option>
+<option value="6">6 - Sangat Sering</option>
+</select>
+
+<label>Mengalami trauma yang sering teringat kembali</label>
+<select id="g6">
+<option value="">Pilih</option>
+<option value="1">1 - Sangat Jarang</option>
+<option value="2">2 - Jarang</option>
+<option value="3">3 - Kadang-kadang</option>
+<option value="4">4 - Cukup Sering</option>
+<option value="5">5 - Sering</option>
+<option value="6">6 - Sangat Sering</option>
+</select>
+
+<label>Sulit fokus dan mudah terdistraksi</label>
+<select id="g7">
+<option value="">Pilih</option>
+<option value="1">1 - Sangat Jarang</option>
+<option value="2">2 - Jarang</option>
+<option value="3">3 - Kadang-kadang</option>
+<option value="4">4 - Cukup Sering</option>
+<option value="5">5 - Sering</option>
+<option value="6">6 - Sangat Sering</option>
+</select>
+
+<label>Memiliki pola makan tidak teratur / ekstrem</label>
+<select id="g8">
+<option value="">Pilih</option>
+<option value="1">1 - Sangat Jarang</option>
+<option value="2">2 - Jarang</option>
+<option value="3">3 - Kadang-kadang</option>
+<option value="4">4 - Cukup Sering</option>
+<option value="5">5 - Sering</option>
+<option value="6">6 - Sangat Sering</option>
+</select>
+
+<label>Merasa memiliki lebih dari satu identitas diri</label>
+<select id="g9">
+<option value="">Pilih</option>
+<option value="1">1 - Sangat Jarang</option>
+<option value="2">2 - Jarang</option>
+<option value="3">3 - Kadang-kadang</option>
+<option value="4">4 - Cukup Sering</option>
+<option value="5">5 - Sering</option>
+<option value="6">6 - Sangat Sering</option>
+</select>
+
+<button type="button" onclick="hitung()">Analisis Sekarang</button>
+
+</form>
+
+<div class="result" id="hasil"></div>
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+function getVal(id){
+return parseInt(document.getElementById(id).value || 0);
+}
+
+function persen(x){
+return Math.round((x / 12) * 100);
+}
+
+function interpretasi(nilai){
+if(nilai <= 40){
+return ["Rendah","kategori-rendah","Kondisi relatif baik. Tetap jaga pola hidup sehat dan kelola stres."];
+}
+else if(nilai <= 70){
+return ["Sedang","kategori-sedang","Perlu perhatian. Lakukan manajemen stres dan konsultasi ringan."];
+}
+else{
+return ["Tinggi","kategori-tinggi","Perlu perhatian serius. Disarankan konsultasi dengan psikolog."];
+}
+}
+
+function tampil(nama, nilai){
+let [kategori, css, saran] = interpretasi(nilai);
+return `<b>${nama}</b>: ${nilai}% (<span class="${css}">${kategori}</span>)<br>
+<small>Rekomendasi: ${saran}</small><br><br>`;
+}
+
+function hitung(){
+
+let g1 = getVal("g1");
+let g2 = getVal("g2");
+let g3 = getVal("g3");
+let g4 = getVal("g4");
+let g5 = getVal("g5");
+let g6 = getVal("g6");
+let g7 = getVal("g7");
+let g8 = getVal("g8");
+let g9 = getVal("g9");
+
+let hasil = "<h3>Hasil Analisis</h3>";
+
+hasil += tampil("Depresi", persen(g1 + g7));
+hasil += tampil("Anxiety", persen(g2));
+hasil += tampil("Bipolar", persen(g3));
+hasil += tampil("Skizofrenia", persen(g4));
+hasil += tampil("OCD", persen(g5));
+hasil += tampil("PTSD", persen(g6));
+hasil += tampil("ADHD", persen(g7));
+hasil += tampil("Eating Disorder", persen(g8));
+hasil += tampil("DID", persen(g9));
+
+document.getElementById("hasil").innerHTML = hasil;
+
+}
+
+</script>
+
+</body>
+</html>
